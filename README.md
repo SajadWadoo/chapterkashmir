@@ -45,3 +45,11 @@ This is an improved technical and content foundation, not a ranking guarantee. N
 
 ### Main office / business affiliation
 The site footer lists Journey Crafters Tour & Travels, Batamaloo, Srinagar, Jammu and Kashmir 190010, India (phone 091035 08070) as the associated main-office / tour-operator listing, based on the Google Business screenshot supplied by the owner. The listing does not establish statutory registration or the legal contracting party; confirm those details before publishing registration claims or issuing booking documents.
+
+
+## Main contact office and legal entity
+- Main contact location: Hotel Opera Inn, Srinagar, Jammu and Kashmir, India. Arrange a meeting in advance.
+- Registered operating entity: Journey Crafters Tour & Travels, stated by the owner to be registered with the Tourism Department of Jammu and Kashmir.
+- Chapter Kashmir is the travel brand operated by Journey Crafters Tour & Travels.
+- Google-listed business address: Batamaloo, Srinagar, Jammu and Kashmir 190010, India; phone 091035 08070. This is kept distinct from the Hotel Opera Inn contact location.
+- No registration number is displayed because one was not provided.
