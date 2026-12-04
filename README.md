@@ -30,7 +30,7 @@
 - Confirm that the LinkedIn profile linked in the founder story is the intended family member's profile.
 - Review the 30-year Kolkata wording for accuracy.
 - Confirm every service mentioned (hotel, taxi, houseboat and package arrangements) is actually offered or clearly labelled as subject to confirmation.
-- Replace externally hosted Wikimedia photos with licensed repository/CDN copies if desired; retain attribution required by the relevant licence.
+- The `assets/` folder contains six locally stored, original AI-generated anime-style Kashmir illustrations. The Dal Lake hero is a full-resolution 1672×941 scene; the five supporting destination illustrations are separate crops from a high-resolution 1672×941 artwork and are kept at their native pixel dimensions to avoid unnecessary enlargement. They are illustrations, not documentary photographs; no third-party photo attribution is required.
 - Do not add an address, office hours, registration, permits, fleet ownership or guaranteed services unless factually verified.
 
 ## SEO expectations

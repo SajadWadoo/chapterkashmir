@@ -1,36 +1,43 @@
-# Chapter Kashmir — project context
+# Chapter Kashmir — Project context
 
 ## Brand
 - Name: Chapter Kashmir
-- Brand promise: “A chapter in your life. A little more Kashmir in your heart.”
-- Positioning: premium, family-led Kashmir travel experience.
-- Primary offering: MUST — sightseeing, comfortable day trips, local activities and family-friendly travel.
-- Secondary offering: ADVENTURE — treks and camping, kept distinct from the main sightseeing offer.
+- Brand line: “A chapter in your life. A little more Kashmir in your heart.”
+- Primary offer: MUST — sightseeing, comfortable day trips and local activities.
+- Secondary offer: ADVENTURE — treks and camping, kept as a separate category.
 - Base: Srinagar, Kashmir, India.
-
-## Contact details supplied for the website
-- WhatsApp: +91 7006271293 — https://wa.me/917006271293
+- WhatsApp: https://wa.me/917006271293
 - Email: SAJIDWADOO@GMAIL.COM
-- Family business: Kashmiri Shawl Emporium, N.S. Road, Chinsurah, Hooghly, West Bengal, India.
-- Founder story: family connection between Kashmir and Bengal; father worked in Kolkata for around 30 years.
-- Brand sentiment: “you will be taken care of by our family, because family understands family.”
+- GitHub repository: https://github.com/SajadWadoo/chapterkashmir
+- Expected GitHub Pages URL: https://sajadwadoo.github.io/chapterkashmir/
 
-## Website / deployment
-- Intended repository: https://github.com/SajadWadoo/chapterkashmir
-- Assumed GitHub Pages URL: https://sajadwadoo.github.io/chapterkashmir/ (confirm GitHub username/repository settings before publishing).
-- Upload the contents of this bundle's root into the repository root. Keep `SEO-Strategy/` if you want the planning documents in the repo; it is not needed for the live site.
-- `sitemap.xml` and `robots.txt` use the assumed GitHub Pages URL.
+## Brand story
+A family-led Kashmir travel venture with a family connection to Bengal. The founder's father worked in Kolkata for around 30 years; the story connects Kashmir and Bengal. Brand promise: “you will be taken care of by our family, because family understands family.” Verify all personal and profile details before publishing.
 
-## Before publishing
-1. Verify the LinkedIn URL in the founder section: https://www.linkedin.com/in/sajadwadoo/
-2. Confirm every advertised service is genuinely available and operational.
-3. Confirm the GitHub Pages URL matches the actual account and repository; update canonical URLs, sitemap and robots.txt if it differs.
-4. Replace any remote image if its source, license or availability changes; retain required attribution.
-5. Keyword volume and difficulty cells in the workbook are intentionally unfilled where no verified keyword-tool export was available. Do not treat estimates as measured data.
+## Visual direction
+Premium, immersive, modern editorial travel design with a vivid cinematic anime-inspired Kashmir illustration style across the whole website. Six locally stored images are used consistently throughout the homepage and destination/guide pages:
+- Dal Lake and decorated shikara at sunset
+- Gulmarg snow and gondola
+- Pahalgam green alpine meadow and river
+- Sonamarg valley
+- Srinagar houseboat
+- Kashmir Great Lakes alpine lake and campsite
 
-## Included
-- Complete multi-page GitHub Pages website source at bundle root.
-- Sitemap, robots.txt, README and 100-article editorial roadmap.
-- SEO strategy document and keyword research workbook in `SEO-Strategy/`.
+These are AI-generated illustrations, not documentary photographs. If documentary photography is added later, use high-resolution, licensed images and keep the illustrated visual identity coherent.
 
-The bundle is prepared for copying into a GitHub Pages repository. It has not itself been deployed to GitHub.
+## Site contents
+- 26 HTML pages covering homepage, packages, family and honeymoon travel, cost and itinerary guides, snowfall, destination guides, houseboats, hotels, taxi service, travel planning and trekking.
+- Sitemap and robots.txt.
+- 100-topic editorial roadmap.
+- Unique metadata/canonical URLs and structured data on landing pages.
+- WhatsApp enquiry flow.
+
+## Deployment
+Extract the website ZIP and copy its contents into the root of the `SajadWadoo/chapterkashmir` repository, replacing old files. Commit to the branch configured for GitHub Pages. Confirm the deployed site and sitemap after publishing.
+
+## Checks before publishing
+- Verify the LinkedIn URL in the founder section.
+- Verify the family story and 30-year Kolkata detail.
+- Only advertise services actually arranged/offered; describe availability as subject to confirmation where appropriate.
+- Do not imply owned vehicles, permits, registration, office premises or guaranteed availability unless verified.
+- Search volume and keyword difficulty fields in the workbook are unverified until populated from a keyword research platform export.
