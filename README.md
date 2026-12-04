@@ -1,23 +1,43 @@
-# Chapter Kashmir — GitHub Pages
+# Chapter Kashmir — Website package for GitHub Pages
 
-This is a static, mobile-first website. It does not require a backend.
+**Target URL:** https://sajadwadoo.github.io/chapterkashmir/
 
-## Publish it
-1. Create a GitHub repository (for example, `chapter-kashmir`).
-2. Upload `index.html`, `robots.txt`, and `sitemap.xml` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-5. GitHub will show the live URL, usually `https://YOUR-USERNAME.github.io/chapter-kashmir/` (or `https://YOUR-USERNAME.github.io/` for a repository named `YOUR-USERNAME.github.io`).
+## What this package does
+- Keeps **MUST** as the first and primary category: sightseeing, comfortable day trips and local activities.
+- Keeps **ADVENTURE** as a separate secondary category for trekking and camping.
+- Adds dedicated, indexable landing pages for tour packages, family trips, honeymoon, trip cost, a 7-day itinerary, snowfall, Gulmarg, Pahalgam, Sonamarg, Doodhpathri, Gurez, houseboats, hotels, taxi service and the family-led business story.
+- Adds a central Kashmir travel guide hub and a 100-topic editorial roadmap (topics are not mass-published as thin pages).
+- Adds unique page titles, descriptions, canonical URLs, social metadata, article/FAQ structured data and contextual internal links.
+- Updates the homepage founder story with the 30-year Kolkata chapter and family promise.
+- Refreshes sitemap.xml and robots.txt for the GitHub Pages URL.
 
-## After publishing
-Replace `https://YOUR-GITHUB-PAGES-URL` in `robots.txt` and `sitemap.xml` with the exact live site URL. Add a canonical URL and Search Console property once the final URL is known.
+## Publish to GitHub Pages
+1. Download and extract this ZIP.
+2. Open the repository: https://github.com/SajadWadoo/chapterkashmir
+3. Upload the **contents** of this folder into the repository root, replacing the previous versions.
+4. Commit to the branch configured under Settings → Pages (currently expected to be `main`, root `/`).
+5. Wait for the GitHub Pages deployment to finish.
+6. Test the homepage and several nested pages on mobile and desktop.
 
-## Images
-The site uses remote Unsplash image URLs. The layout includes fallback background colours, but the photos require an internet connection and the image provider to be reachable. If a particular image URL is unavailable, replace it with a licensed image you own or have permission to use, uploaded into an `images/` folder in this repository.
+## Google indexing
+1. Open Google Search Console: https://search.google.com/search-console/
+2. Verify the URL-prefix property: `https://sajadwadoo.github.io/chapterkashmir/`
+3. Submit: `https://sajadwadoo.github.io/chapterkashmir/sitemap.xml`
+4. Use URL Inspection for the homepage and key MUST pages. Request indexing where available.
+5. Check indexing and actual queries in Search Console over time.
 
-## Contact
-WhatsApp: +91 70062 71293  
-Email: SAJIDWADOO@GMAIL.COM  
-Base: Srinagar, Kashmir, India
+## Before publishing
+- Confirm that the LinkedIn profile linked in the founder story is the intended family member's profile.
+- Review the 30-year Kolkata wording for accuracy.
+- Confirm every service mentioned (hotel, taxi, houseboat and package arrangements) is actually offered or clearly labelled as subject to confirmation.
+- Replace externally hosted Wikimedia photos with licensed repository/CDN copies if desired; retain attribution required by the relevant licence.
+- Do not add an address, office hours, registration, permits, fleet ownership or guaranteed services unless factually verified.
 
-The enquiry form opens WhatsApp with a prefilled message. It does not store submissions or process payments.
+## SEO expectations
+This is an improved technical and content foundation, not a ranking guarantee. No one can guarantee that Google will show a website for every Kashmir-related search or place it first. Search visibility depends on indexing, original helpful content, competition, reputation, relevant mentions/links, page performance, and ongoing updates. The sitemap is a discovery hint, not a promise of indexing.
+
+## Useful links
+- WhatsApp: https://wa.me/917006271293
+- Email: mailto:SAJIDWADOO@GMAIL.COM
+- Google Search Console: https://search.google.com/search-console/
+- Editorial roadmap: CONTENT_ROADMAP_100_ARTICLES.md
