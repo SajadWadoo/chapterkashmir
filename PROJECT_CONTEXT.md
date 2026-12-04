@@ -41,3 +41,14 @@ Extract the website ZIP and copy its contents into the root of the `SajadWadoo/c
 - Only advertise services actually arranged/offered; describe availability as subject to confirmation where appropriate.
 - Do not imply owned vehicles, permits, registration, office premises or guaranteed availability unless verified.
 - Search volume and keyword difficulty fields in the workbook are unverified until populated from a keyword research platform export.
+
+
+## Main office / business affiliation (Google Business listing supplied by user)
+- Business name: Journey Crafters Tour & Travels
+- Category: Tour operator
+- Address: Batamaloo, Srinagar, Jammu and Kashmir 190010, India
+- Phone: 091035 08070
+- Listed service: Private tours
+- Google listing screenshot showed 4.8/5 from 32 reviews and “Open 24 hours” at the time of the screenshot; these can change and are not hard-coded as permanent claims.
+- Maps search link: https://www.google.com/maps/search/?api=1&query=Journey+Crafters+Tour+%26+Travels%2C+Batamaloo%2C+Srinagar%2C+Jammu+and+Kashmir+190010
+- Website presentation: “Main Office / Business Affiliation”. This does not assert that Journey Crafters Tour & Travels is the registered legal entity for Chapter Kashmir. Verify legal entity name, registrations, permits and contracting/invoice party before making statutory claims.

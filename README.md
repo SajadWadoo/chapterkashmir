@@ -41,3 +41,7 @@ This is an improved technical and content foundation, not a ranking guarantee. N
 - Email: mailto:SAJIDWADOO@GMAIL.COM
 - Google Search Console: https://search.google.com/search-console/
 - Editorial roadmap: CONTENT_ROADMAP_100_ARTICLES.md
+
+
+### Main office / business affiliation
+The site footer lists Journey Crafters Tour & Travels, Batamaloo, Srinagar, Jammu and Kashmir 190010, India (phone 091035 08070) as the associated main-office / tour-operator listing, based on the Google Business screenshot supplied by the owner. The listing does not establish statutory registration or the legal contracting party; confirm those details before publishing registration claims or issuing booking documents.
